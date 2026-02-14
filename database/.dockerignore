@@ -1,0 +1,4 @@
+# Ignorar archivos innecesarios durante el build de Docker
+*.md
+.git
+.gitignore
